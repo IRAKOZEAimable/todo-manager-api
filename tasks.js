@@ -14,18 +14,18 @@ app.get("/tasks", (req, res) => {
 });
 
 // GET TASK BY ID
-app.get("/tasks/:id", (req, res) => {
-    const id = Number(req.params.id);
+// app.get("/tasks/:id", (req, res) => {
+//     const id = Number(req.params.id);
 
-    const task = tasks.find(task => task.id === id);
+//     const task = tasks.find(task => task.id === id);
 
-    if(!task) {
-        return res.status(404).json({message: "Could not find a task with id of " + id })
-    }
+//     if(!task) {
+//         return res.status(404).json({message: "Could not find a task with id of " + id })
+//     }
 
-    res.json(task);
+//     res.json(task);
 
-})
+// })
 
 app.listen(4300, () => {
     console.log("Server is running on http://localhost:4300")
