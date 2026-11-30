@@ -9,5 +9,11 @@ const tasks = [
     {id: 3, title: "SPORT", description:"This helps me to live healthier", priority:"medium", completed: true}
 ];
 
+app.get("/tasks", (req, res) => {
+    res.status(200).json(tasks);
+});
 
+app.listen(4300, () => {
+    console.log("Server is running on http://localhost:4300")
+});
 
