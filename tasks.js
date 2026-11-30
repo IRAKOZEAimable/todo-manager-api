@@ -2,3 +2,12 @@ import express from "express";
 
 const app = express();
 app.use(express.json());
+
+const tasks = [
+    {id: 1, title: "Reading Bible", description:"This is Bible study", priority:"high", completed: true},
+    {id: 2, title: "Learn Full Stack", description:"Here I improve software development skills ", priority:"high", completed: false},
+    {id: 3, title: "SPORT", description:"This helps me to live healthier", priority:"medium", completed: true}
+];
+
+
+
