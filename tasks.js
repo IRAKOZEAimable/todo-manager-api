@@ -27,6 +27,24 @@ app.get("/tasks/:id", (req, res) => {
 
 })
 
+// CREATE A TASK
+app.post("/tasks", (req, res) => {
+    const newTask = {
+        id: tasks.length > 0 ? Math.max(...tasks.map(task => task.id)) + 1 : 1,
+        title: req.body.title,
+        description: req.body.description,
+        priority: req.body.priority,
+        completed: req.body.completed
+    }
+
+    tasks.push(newTask);
+
+    res.status(200).json({
+        message: "Task created successfully",
+        task: newTask
+    });
+});
+
 app.listen(4300, () => {
     console.log("Server is running on http://localhost:4300")
 });

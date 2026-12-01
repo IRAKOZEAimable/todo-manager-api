@@ -2,4 +2,15 @@ GET http://localhost:4300/tasks
 
 ###
 
-GET http://localhost:4300/tasks/3
+GET http://localhost:4300/tasks/4
+
+###
+POST http://localhost:4300/tasks
+Content-Type: application/json
+
+{
+    "title": "Playing Piano",
+    "description": "Making melody to the Lord",
+    "priority": "medium",
+    "completed": false
+}
