@@ -36,3 +36,6 @@ Content-Type: application/json
     "priority": "high",
     "completed": true
 }
+
+###
+DELETE  http://localhost:4300/tasks/3

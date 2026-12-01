@@ -90,6 +90,25 @@ app.put("/tasks/:id", (req, res) => {
 
 })
 
+// DELETE A TASK
+app.delete("/tasks/:id", (req, res) => {
+    const id = Number(req.params.id);
+
+    const taskIndex = tasks.findIndex(task => task.id === id);
+
+    if(taskIndex === -1) {
+        res.status(404).json({ message: "Task not found"});
+    }
+
+    const deleteTask = tasks.splice(taskIndex, 1);
+
+    res.status(200).json({
+        message: "Task deleted successfully",
+        task: deleteTask[0]
+    });
+});
+
+
 app.listen(4300, () => {
     console.log("Server is running on http://localhost:4300")
 });
