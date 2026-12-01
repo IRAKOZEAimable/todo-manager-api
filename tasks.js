@@ -60,8 +60,35 @@ app.patch("/tasks/:id", (req, res) => {
         message: "Task updated successfully",
         task: task
     });
-    
+
 });
+
+// Update the entire task
+app.put("/tasks/:id", (req, res) => {
+    const id = Number(req.params.id);
+
+    const taskIndex = tasks.findIndex(task => task.id === id);
+
+    if(taskIndex === -1) {
+        res.status(404).json({ message: "Task not found"});
+    }
+
+    const updatedTask = {
+        id: id,
+        title: req.body.title,
+        description: req.body.description,
+        priority: req.body.priority,
+        completed: req.body.completed,
+    }
+
+    tasks[taskIndex] = updatedTask;
+
+    res.status(200).json({
+        message: "Task updated successfully",
+        task: updatedTask
+    })
+
+})
 
 app.listen(4300, () => {
     console.log("Server is running on http://localhost:4300")

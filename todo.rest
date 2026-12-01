@@ -25,3 +25,14 @@ Content-Type: application/json
     "priority": "medium",
     "completed": false
 }
+
+###
+PUT http://localhost:4300/tasks/3
+Content-Type: application/json
+
+{
+    "title": "Playing drums",
+    "description": "Drumming for Jesus",
+    "priority": "high",
+    "completed": true
+}
