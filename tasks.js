@@ -45,6 +45,24 @@ app.post("/tasks", (req, res) => {
     });
 });
 
+// Update a task partially 
+app.patch("/tasks/:id", (req, res) => {
+    const id = Number(req.params.id);
+    const task = tasks.find(task => task.id === id);
+
+    if(!task) {
+        res.status(404).json({message: "could not find a task with id of " + id});
+    }
+
+    Object.assign(task, req.body);
+
+    res.json({
+        message: "Task updated successfully",
+        task: task
+    });
+    
+});
+
 app.listen(4300, () => {
     console.log("Server is running on http://localhost:4300")
 });

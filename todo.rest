@@ -14,3 +14,14 @@ Content-Type: application/json
     "priority": "medium",
     "completed": false
 }
+
+###
+PATCH http://localhost:4300/tasks/3
+Content-Type: application/json
+
+{
+    "title": "Playing Saxophone",
+    "description": "Making melody to the Lord",
+    "priority": "medium",
+    "completed": false
+}
