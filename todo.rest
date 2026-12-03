@@ -11,8 +11,9 @@ Content-Type: application/json
 {
     "title": "Playing Piano",
     "description": "Making melody to the Lord",
-    "priority": "medium",
-    "completed": false
+    "completed": false,
+    "priority": "medium"
+    
 }
 
 ###
