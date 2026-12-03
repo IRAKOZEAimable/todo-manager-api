@@ -1,6 +1,7 @@
 import express from "express";
 import connectDb from "./config/db.js";
-import { createTask, getTasks } from "./controllers/taskController.js";
+import { createTask} from "./controllers/taskController.js";
+import { getTasks } from "./controllers/taskController.js";
 
 const app = express();
 
