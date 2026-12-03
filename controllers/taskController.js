@@ -11,13 +11,13 @@ export const createTask = async (req, res) => {
             priority
         });
 
-        res.status(200).json(task);
+        res.status(201).json(task);
     } catch (error) {
         res.status(400).json({ message: error.message });
     }
 } 
 
-export const getTasks = async () => {
+export const getTasks = async (req, res) => {
     try {
         const tasks = await Task.find();
         res.status(200).json(tasks);

@@ -9,10 +9,10 @@ POST http://localhost:4300/tasks
 Content-Type: application/json
 
 {
-    "title": "Playing Piano",
-    "description": "Making melody to the Lord",
+    "title": "Reading Bible",
+    "description": "grow spiritually and invite the presence of God",
     "completed": false,
-    "priority": "medium"
+    "priority": "high"
     
 }
 
