@@ -1,4 +1,5 @@
 GET http://localhost:4300/tasks
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjY4MjYyLCJleHAiOjE3OTcyNzE4NjJ9._YzUcoDgtRc--VgCLdjc3thjN-2v6X5qjzd4cJIn9K4
 
 ###
 
