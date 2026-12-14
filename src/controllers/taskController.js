@@ -16,7 +16,11 @@ export const createTask = async (req, res) => {
 // getting all tasks
 export const getAllTasks = async (req, res) => {
     try {
-        const tasks = await prisma.task.findMany();
+        const tasks = await prisma.task.findMany({
+            where: {
+                userId: req.user.id
+            }
+        });
         res.json(tasks);
     } catch (error) {
         res.status(500).json({ error: error.message });
