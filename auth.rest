@@ -2,8 +2,8 @@ POST http://localhost:4300/auth/register
 Content-Type: application/json
 
 {
-    "name": "Aimable IRAKOZE",
-    "email": "aimable@example.com",
+    "name": "Fred RWEMA",
+    "email": "fred@example.com",
     "password": "aime123"
 }
 
