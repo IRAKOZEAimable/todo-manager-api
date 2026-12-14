@@ -58,5 +58,13 @@ export const updateTask = async (req, res) => {
 
 // delete a specific Task
 export const deleteTask = async (req, res) => {
-    // ...................
+    const {id} = req.params;
+    try {
+        await prisma.task.delete({
+            where: { id: parseInt(id) },
+        });
+        res.status(204).send();
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
 };

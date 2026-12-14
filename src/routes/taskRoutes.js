@@ -20,6 +20,6 @@ router.post("/", validateRequest(createTaskSchema), createTask);
 router.get("/", getAllTasks);
 router.get("/:id", getTaskById);
 router.put("/:id", validateRequest(updateTaskSchema), updateTask);
-router.delete("/", deleteTask);
+router.delete("/:id", authMiddleware, deleteTask);
 
 export default router;
