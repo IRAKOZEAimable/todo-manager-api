@@ -25,7 +25,20 @@ export const getAllTasks = async (req, res) => {
 
 // get specific Task
 export const getTaskById = async (req, res) => {
-    // ............
+    const {id} = req.params;
+    try {
+        const task = await prisma.task.findUnique({
+            where: { id: parseInt(id) },
+        });
+        
+        if (task) {
+            res.json(task);
+        } else {
+            res.status(404).json({ error: "Task not found" });
+        }
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
 };
 
 // update a task
