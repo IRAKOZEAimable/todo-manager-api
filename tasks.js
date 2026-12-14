@@ -1,11 +1,14 @@
 import express from "express";
 import { connectDb } from "./src/config/db.js";
-
+import authRoutes from "./src/routes/authRoutes.js"
 
 const app = express();
 const PORT = 4300
 
 app.use(express.json());
+
+app.use("/auth", authRoutes);
+
 
 const startServer = async () => {
     try {
