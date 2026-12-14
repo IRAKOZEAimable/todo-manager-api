@@ -30,7 +30,17 @@ export const getTaskById = async (req, res) => {
 
 // update a task
 export const updateTask = async (req, res) => {
-    // ..................
+    const {id} = req.params;
+    const { title, description, priority } = req.body
+    try {
+        const task = await prisma.task.update({
+            where: { id: parseInt(id) },
+            data: {  title, description, priority, userId: req.user.id},
+        });
+        res.status(200).json(task);
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
 };
 
 // delete a specific Task
