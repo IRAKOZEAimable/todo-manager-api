@@ -1,29 +1,26 @@
 import express from "express";
-import connectDb from "./config/db.js";
-import { createTask, deleteTaskById, getTaskById, updateTaskById} from "./controllers/taskController.js";
-import { getTasks } from "./controllers/taskController.js";
+import { connectDb } from "./src/config/db.js";
+
 
 const app = express();
-
-connectDb();
+const PORT = 4300
 
 app.use(express.json());
 
-app.post("/tasks", createTask);
+const startServer = async () => {
+    try {
+        await connectDb();
 
-app.get("/tasks", getTasks);
+        app.listen(PORT, () => {
+            console.log(`Server is running on http://localhost:${PORT}`)
+        });
+    } catch (error) {
+        console.loh("Error starting server: ", error.message);
+        process.exit(1);
+    }
+};
 
-app.get("/tasks/:id", getTaskById);
-
-app.put("/tasks/:id", updateTaskById);
-
-app.delete("/tasks/:id", deleteTaskById);
-
-
-app.listen(4300, () => {
-    console.log("Server is running on http://localhost:4300")
-});
-
+startServer();
 
 // const tasks = [
 //     {id: 1, title: "Reading Bible", description:"This is Bible study", priority:"high", completed: true},
