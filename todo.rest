@@ -9,13 +9,12 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiO
 ###
 POST http://localhost:4300/tasks
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjYzNDIzLCJleHAiOjE3OTcyNjcwMjN9.I5kRIsI_efC_2nbCPEtZBsGhG14WlXdKuYJPkxsTKz4
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjY5NDQ5LCJleHAiOjE3OTcyNzMwNDl9.sPeOKinS9RdLX2vwu4IrOj9pKO-93-9rEQ6kdsqUDMI
 
 {
-    "title": "Coding",
-    "description": "Working on software skills",
-    "priority": "high"
-    
+    "title": "Visit friends",
+    "description": "build strategic relationship",
+    "priority": "low"  
 }
 
 ###
@@ -43,3 +42,4 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiO
 
 ###
 DELETE  http://localhost:4300/tasks/5
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjY5NDQ5LCJleHAiOjE3OTcyNzMwNDl9.sPeOKinS9RdLX2vwu4IrOj9pKO-93-9rEQ6kdsqUDMI
