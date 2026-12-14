@@ -6,3 +6,21 @@ Content-Type: application/json
     "email": "aimable@example.com",
     "password": "aime123"
 }
+
+###
+POST http://localhost:4300/auth/login
+Content-Type: application/json
+
+{
+    "email": "aimable@example.com",
+    "password": "aime123"
+}
+
+###
+POST http://localhost:4300/auth/logout
+Content-Type: application/json
+
+{
+    "email": "aimable@example.com",
+    "password": "aime123"
+}
