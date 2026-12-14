@@ -7,11 +7,11 @@ GET http://localhost:4300/tasks/6b11ac0ad677993283338715
 ###
 POST http://localhost:4300/tasks
 Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjU5OTQ2LCJleHAiOjE3OTcyNjM1NDZ9.7kOxJ3Gow2vlY57gMsEve_q_7-gkh-9vg3_pr4XnDMM
 
 {
     "title": "Reading Bible",
     "description": "grow spiritually and invite the presence of God",
-    "completed": false,
     "priority": "high"
     
 }
