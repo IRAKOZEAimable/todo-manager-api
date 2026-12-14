@@ -1,0 +1,39 @@
+import { prisma } from "../config/db.js";
+
+// creating a task
+export const createTask = async (req, res) => {
+     const { title, description, priority } = req.body;
+    try {
+        const task = await prisma.task.create({
+        data: { title, description, priority, userId: req.user.id },
+    });
+    res.status(201).json(task);
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
+};
+
+// getting all tasks
+export const getAllTasks = async (req, res) => {
+    try {
+        const tasks = await prisma.task.findMany();
+        res.json(tasks);
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
+};
+
+// get specific Task
+export const getTaskById = async (req, res) => {
+    // ............
+};
+
+// update a task
+export const updateTask = async (req, res) => {
+    // ..................
+};
+
+// delete a specific Task
+export const deleteTask = async (req, res) => {
+    // ...................
+};
