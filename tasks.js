@@ -1,4 +1,5 @@
 import express from "express";
+import cookieParser from "cookie-parser";
 import "dotenv/config";
 import { connectDb } from "./src/config/db.js";
 import authRoutes from "./src/routes/authRoutes.js"
@@ -7,6 +8,7 @@ const app = express();
 const PORT = 4300
 
 app.use(express.json());
+app.use(cookieParser());
 
 app.use("/auth", authRoutes);
 
