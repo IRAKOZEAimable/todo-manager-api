@@ -14,7 +14,6 @@ app.use(cookieParser());
 app.use("/auth", authRoutes);
 app.use("/tasks", taskRoutes);
 
-
 const startServer = async () => {
     try {
         await connectDb();
