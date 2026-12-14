@@ -1,16 +1,26 @@
-import mongoose from "mongoose";
+import { PrismaClient } from "@prisma/client";
+import { PrismaPg } from "@prisma/adapter-pg";
+
+const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL,
+});
+
+const prisma = new PrismaClient({
+    log:
+    process.env.NODE_ENV === "development"
+    ? ["query", "info", "warn", "error"]
+    : ["error"],
+    adapter,
+ });
 
 const connectDb = async () => {
     try {
-        await mongoose.connect("mongodb+srv://aimableirakoze200_db_user:aAnGy3mtQG5nqXR@cluster0.qxfzw3i.mongodb.net/", {
-            dbName: "todo-manager-api-db"
-        });
-
-        console.log("MangoDB created successfully");
+        await prisma.$connect();
+        console.log("PostgreSQL connected successfully!");
     } catch (error) {
-        console.log("MangoDB connection error:", error.message);
+        console.log("Error connecting to PostgreSQL:", error.message);
         process.exit(1);
     }
-}
+};
 
-export default connectDb;
+export { prisma, connectDb };
+
