@@ -7,11 +7,11 @@ GET http://localhost:4300/tasks/6b11ac0ad677993283338715
 ###
 POST http://localhost:4300/tasks
 Content-Type: application/json
-Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZW1haWwiOiJmcmVkQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjYxMTg3LCJleHAiOjE3OTcyNjQ3ODd9.ZgxFUzTkyYkAs9I7IsblU8aFF7gPhFYkdyyus3Eh94Y
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjYzNDIzLCJleHAiOjE3OTcyNjcwMjN9.I5kRIsI_efC_2nbCPEtZBsGhG14WlXdKuYJPkxsTKz4
 
 {
-    "title": "Playing piano",
-    "description": "Making melody to the Lord",
+    "title": "Coding",
+    "description": "Working on software skills",
     "priority": "high"
     
 }
@@ -28,12 +28,16 @@ Content-Type: application/json
 }
 
 ###
-PUT http://localhost:4300/tasks/6b11abcbd677993283338714
+PUT http://localhost:4300/tasks/5
 Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjYzNDIzLCJleHAiOjE3OTcyNjcwMjN9.I5kRIsI_efC_2nbCPEtZBsGhG14WlXdKuYJPkxsTKz4
 
 {
-    "title": "Making Gospel Music"
+    "title": "Coding",
+    "description": "Working on software projects",
+    "priority": "high"
+    
 }
 
 ###
-DELETE  http://localhost:4300/tasks/6b11ac0ad677993283338715
+DELETE  http://localhost:4300/tasks/5
