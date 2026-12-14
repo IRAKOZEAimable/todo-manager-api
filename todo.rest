@@ -1,10 +1,3 @@
-GET http://localhost:4300/tasks
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjY4MjYyLCJleHAiOjE3OTcyNzE4NjJ9._YzUcoDgtRc--VgCLdjc3thjN-2v6X5qjzd4cJIn9K4
-
-###
-
-GET http://localhost:4300/tasks/4
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjY4NTQ3LCJleHAiOjE3OTcyNzIxNDd9.jFef7f3Y8oGTjh9lXk5KaOW9UzrDQ7TzQ8Pb5MnLXms
 
 ###
 POST http://localhost:4300/tasks
@@ -18,15 +11,13 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiO
 }
 
 ###
-PATCH http://localhost:4300/tasks/3
-Content-Type: application/json
+GET http://localhost:4300/tasks
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjY4MjYyLCJleHAiOjE3OTcyNzE4NjJ9._YzUcoDgtRc--VgCLdjc3thjN-2v6X5qjzd4cJIn9K4
 
-{
-    "title": "Playing Saxophone",
-    "description": "Making melody to the Lord",
-    "priority": "medium",
-    "completed": false
-}
+###
+
+GET http://localhost:4300/tasks/4
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhaW1hYmxlQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MjY4NTQ3LCJleHAiOjE3OTcyNzIxNDd9.jFef7f3Y8oGTjh9lXk5KaOW9UzrDQ7TzQ8Pb5MnLXms
 
 ###
 PUT http://localhost:4300/tasks/5
