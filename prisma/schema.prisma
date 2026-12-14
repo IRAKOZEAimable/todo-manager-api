@@ -37,7 +37,7 @@ model Task {
   completed   Boolean  @default(false)
 
   userId      Int
-  user        User     @relation("TaskCreator", fields: [userId], references: [id], onDelete: Cascade)
+  user        User     @relation("TaskCreator", fields: [userId], references: [id])
 
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
